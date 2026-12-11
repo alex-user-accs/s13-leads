@@ -20,7 +20,7 @@
     "statCars": "cars detailed",
     "statRating": "Google rating",
     "statQuality": "quality guarantee",
-    "photoAlt": "Car after detailing at S13 studio in Vinnytsia"
+    "photoAlt": "S13 detailing studio in Vinnytsia: black Lexus under hexagon lighting"
   },
   "services": {
     "label": "Services",
@@ -81,8 +81,8 @@
     "sub": "Drag the slider to compare the state before and after our work.",
     "before": "BEFORE",
     "after": "AFTER",
-    "beforeAlt": "Driver's footwell carpet before interior cleaning — sand and dirt",
-    "afterAlt": "The same carpet after interior cleaning at S13 studio",
+    "beforeAlt": "Centre console and passenger floor mat before interior cleaning — dust and dirt",
+    "afterAlt": "The same console and floor mat after interior cleaning at S13 studio",
     "sliderAria": "Before and after photo comparison, drag or use arrow keys"
   },
   "process": {
